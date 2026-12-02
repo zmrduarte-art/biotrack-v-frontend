@@ -1,4 +1,5 @@
-import { FormEvent, useCallback, useEffect, useState } from "react";
+import type { FormEvent } from "react";
+import { useCallback, useEffect, useState } from "react";
 
 const API_BASE = (
   import.meta.env.VITE_API_URL || "https://biotrack-v-backend.onrender.com"
